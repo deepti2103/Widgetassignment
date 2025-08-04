@@ -1,0 +1,86 @@
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  color: #2f3640;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+.app-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+
+.widget {
+  background-color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.widget:hover {
+  transform: translateY(-4px);
+}
+
+.widget h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #40739e;
+}
+
+.widget p {
+  margin: 0.5rem 0;
+}
+
+.widget ul {
+  list-style: none;
+  padding: 0;
+}
+
+.widget li {
+  margin: 0.5rem 0;
+}
+
+.widget a {
+  color: #487eb0;
+  text-decoration: none;
+}
+
+.widget a:hover {
+  text-decoration: underline;
+}
+
+
+button {
+  margin-top: 1rem;
+  background-color: #00a8ff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #0097e6;
+}
+
+button:active {
+  transform: scale(0.98);
+}
